@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Manicure semipermanente">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#144043"/>
+      <stop offset="0.55" stop-color="#0C2024"/>
+      <stop offset="1" stop-color="#0A0F14"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="52%" cy="40%" r="55%">
+      <stop offset="0" stop-color="#C6601F" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#2E6F73" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#0A0F14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EADCC8"/>
+      <stop offset="1" stop-color="#C6601F"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EADCC8" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#EADCC8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <circle cx="400" cy="300" r="210" fill="none" stroke="#EADCC8" stroke-opacity="0.1"/>
+  <circle cx="400" cy="300" r="150" fill="none" stroke="#C6601F" stroke-opacity="0.2"/>
+
+  <g opacity="0.5">
+    <path d="M250 0L330 300H470L550 0Z" fill="url(#beam)"/>
+  </g>
+
+  <g transform="translate(400 300)">
+    <ellipse cx="0" cy="152" rx="150" ry="24" fill="#0A0F14" opacity="0.4"/>
+    <rect x="-76" y="-20" width="152" height="172" rx="32" fill="#EADCC8" fill-opacity="0.1" stroke="#EADCC8" stroke-opacity="0.5"/>
+    <rect x="-50" y="20" width="100" height="108" rx="18" fill="url(#liquid)" opacity="0.95"/>
+    <rect x="-42" y="-110" width="84" height="92" rx="16" fill="#0A0F14" stroke="#EADCC8" stroke-opacity="0.4"/>
+    <rect x="-60" y="-14" width="120" height="30" rx="10" fill="#EADCC8" opacity="0.85"/>
+    <path d="M-30 54C-12 44 12 44 30 54" stroke="#0A0F14" stroke-opacity="0.3" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M-58 -70C-58 -96 -34 -96 -34 -70" stroke="#7FB3B8" stroke-opacity="0.5" stroke-width="1.6" fill="none"/>
+  </g>
+
+  <g stroke="#EADCC8" stroke-opacity="0.45" stroke-width="1.3" fill="none" stroke-linecap="round">
+    <path d="M400 92V44M356 108L330 68M444 108L470 68"/>
+  </g>
+  <g fill="#EADCC8">
+    <circle cx="400" cy="38" r="3" opacity="0.7"/>
+    <circle cx="324" cy="62" r="2.2" opacity="0.5"/>
+    <circle cx="476" cy="62" r="2.2" opacity="0.5"/>
+  </g>
+
+  <g fill="#C6601F">
+    <circle cx="176" cy="150" r="5" opacity="0.85"/>
+    <circle cx="636" cy="446" r="4" opacity="0.7"/>
+  </g>
+  <g stroke="#7FB3B8" stroke-opacity="0.3" stroke-width="1">
+    <path d="M150 470H250M560 130H660"/>
+  </g>
+</svg>

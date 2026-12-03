@@ -1,0 +1,144 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  ADMIN
+  STAFF
+}
+
+enum AppointmentStatus {
+  PENDING
+  CONFIRMED
+  CANCELLED
+  COMPLETED
+  NO_SHOW
+}
+
+model User {
+  id           String        @id @default(cuid())
+  name         String
+  email        String        @unique
+  passwordHash String
+  role         Role          @default(ADMIN)
+  isActive     Boolean       @default(true)
+  professional Professional?
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+
+  @@index([email])
+}
+
+model Professional {
+  id           String        @id @default(cuid())
+  name         String
+  title        String?
+  isActive     Boolean       @default(true)
+  userId       String?       @unique
+  user         User?         @relation(fields: [userId], references: [id], onDelete: SetNull)
+  appointments Appointment[]
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+
+  @@index([isActive])
+}
+
+model Client {
+  id           String        @id @default(cuid())
+  fullName     String
+  phone        String        @unique
+  email        String?
+  appointments Appointment[]
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+
+  @@index([fullName])
+}
+
+model Service {
+  id              String        @id @default(cuid())
+  name            String
+  description     String
+  price           Decimal       @db.Decimal(10, 2)
+  durationMinutes Int
+  imageUrl        String?
+  isActive        Boolean       @default(true)
+  sortOrder       Int           @default(0)
+  appointments    Appointment[]
+  createdAt       DateTime      @default(now())
+  updatedAt       DateTime      @updatedAt
+
+  @@index([isActive, sortOrder])
+}
+
+model Appointment {
+  id              String            @id @default(cuid())
+  code            String            @unique
+  clientId        String
+  serviceId       String
+  professionalId  String
+  appointmentDate DateTime          @db.Date
+  startTime       String            @db.VarChar(5)
+  endTime         String            @db.VarChar(5)
+  slotKey         String?           @db.VarChar(5)
+  price           Decimal           @db.Decimal(10, 2)
+  durationMinutes Int
+  status          AppointmentStatus @default(PENDING)
+  notes           String?
+  client          Client            @relation(fields: [clientId], references: [id], onDelete: Restrict)
+  service         Service           @relation(fields: [serviceId], references: [id], onDelete: Restrict)
+  professional    Professional      @relation(fields: [professionalId], references: [id], onDelete: Restrict)
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+
+  @@unique([professionalId, appointmentDate, slotKey])
+  @@index([appointmentDate, status])
+  @@index([clientId])
+  @@index([serviceId])
+  @@index([status])
+}
+
+model BusinessHour {
+  id          String   @id @default(cuid())
+  dayOfWeek   Int      @unique
+  openingTime String   @default("09:00") @db.VarChar(5)
+  closingTime String   @default("19:00") @db.VarChar(5)
+  breakStart  String?  @db.VarChar(5)
+  breakEnd    String?  @db.VarChar(5)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model BlockedDate {
+  id        String   @id @default(cuid())
+  date      DateTime @unique @db.Date
+  reason    String?
+  createdAt DateTime @default(now())
+}
+
+model BusinessSettings {
+  id                  String   @id @default("default")
+  businessName        String   @default("Monarca")
+  tagline             String   @default("Manicure & Pedicure")
+  phone               String   @default("")
+  whatsapp            String   @default("")
+  email               String   @default("")
+  address             String   @default("")
+  instagram           String   @default("")
+  facebook            String   @default("")
+  tiktok              String   @default("")
+  slotIntervalMinutes Int      @default(15)
+  bufferMinutes       Int      @default(10)
+  minNoticeMinutes    Int      @default(120)
+  maxAdvanceDays      Int      @default(60)
+  timezone            String   @default("America/Bogota")
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+}

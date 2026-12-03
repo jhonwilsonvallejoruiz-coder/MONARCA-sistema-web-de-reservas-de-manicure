@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Retiro y cuidado">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#144244"/>
+      <stop offset="0.55" stop-color="#0C2024"/>
+      <stop offset="1" stop-color="#0A0F14"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0" stop-color="#C6601F" stop-opacity="0.45"/>
+      <stop offset="0.55" stop-color="#2E6F73" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0A0F14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="drop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EADCC8"/>
+      <stop offset="0.5" stop-color="#7FB3B8"/>
+      <stop offset="1" stop-color="#2E6F73"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C6601F"/>
+      <stop offset="1" stop-color="#7A3510"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <circle cx="400" cy="300" r="210" fill="none" stroke="#EADCC8" stroke-opacity="0.1"/>
+  <circle cx="400" cy="300" r="150" fill="none" stroke="#7FB3B8" stroke-opacity="0.15"/>
+
+  <g transform="translate(408 300)">
+    <path d="M0 -200C74 -92 118 -30 118 34C118 104 66 156 0 156C-66 156 -118 104 -118 34C-118 -30 -74 -92 0 -200Z" fill="url(#drop)" opacity="0.95"/>
+    <path d="M0 -148C44 -74 74 -30 74 26C74 74 42 108 0 108C-42 108 -74 74 -74 26C-74 -30 -44 -74 0 -148Z" fill="#0A0F14" opacity="0.12"/>
+    <path d="M-38 -22C-52 16 -46 58 -20 86" stroke="#EADCC8" stroke-opacity="0.65" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="-30" cy="-34" rx="12" ry="22" fill="#EADCC8" opacity="0.4" transform="rotate(24 -30 -34)"/>
+
+    <g transform="translate(-142 40) rotate(-24)">
+      <path d="M0 0C52 -40 116 -28 136 0C116 28 52 40 0 0Z" fill="url(#leaf)"/>
+      <path d="M0 0C38 4 90 8 136 0" stroke="#EADCC8" stroke-opacity="0.45" stroke-width="1.3" fill="none"/>
+    </g>
+
+    <g fill="#EADCC8" opacity="0.7">
+      <circle cx="160" cy="-150" r="4"/>
+      <circle cx="192" cy="-110" r="2.4"/>
+      <circle cx="-176" cy="-126" r="3"/>
+    </g>
+  </g>
+
+  <g stroke="#EADCC8" stroke-opacity="0.35" stroke-width="1.3" fill="none" stroke-linecap="round">
+    <path d="M180 500C226 468 280 476 304 510"/>
+    <path d="M512 130C556 100 606 110 626 146"/>
+  </g>
+  <circle cx="178" cy="130" r="5" fill="#C6601F"/>
+</svg>

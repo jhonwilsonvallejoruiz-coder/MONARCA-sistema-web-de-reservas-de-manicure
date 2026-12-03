@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustración floral de Monarca">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#123F40"/>
+      <stop offset="0.6" stop-color="#0C2226"/>
+      <stop offset="1" stop-color="#0A0F14"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#7FB3B8" stop-opacity="0.4"/>
+      <stop offset="0.6" stop-color="#2E6F73" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#0A0F14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="petalA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EADCC8"/>
+      <stop offset="0.55" stop-color="#7FB3B8"/>
+      <stop offset="1" stop-color="#2E6F73"/>
+    </linearGradient>
+    <linearGradient id="petalB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7FB3B8"/>
+      <stop offset="1" stop-color="#0F3D3E"/>
+    </linearGradient>
+    <linearGradient id="petalC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C6601F"/>
+      <stop offset="1" stop-color="#7A3510"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#halo)"/>
+  <circle cx="400" cy="450" r="300" fill="none" stroke="#EADCC8" stroke-opacity="0.08"/>
+  <circle cx="400" cy="450" r="230" fill="none" stroke="#7FB3B8" stroke-opacity="0.14"/>
+
+  <g transform="translate(400 440)">
+    <g opacity="0.95">
+      <g transform="rotate(0)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="url(#petalA)"/>
+        <path d="M0 -250C18 -170 20 -74 0 0" stroke="#0A0F14" stroke-opacity="0.18" stroke-width="1.4" fill="none"/>
+      </g>
+      <g transform="rotate(60)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="url(#petalB)"/>
+      </g>
+      <g transform="rotate(120)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="url(#petalA)"/>
+      </g>
+      <g transform="rotate(180)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="url(#petalB)"/>
+      </g>
+      <g transform="rotate(240)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="url(#petalA)"/>
+      </g>
+      <g transform="rotate(300)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="url(#petalB)"/>
+      </g>
+    </g>
+
+    <g transform="scale(0.62)">
+      <g transform="rotate(30)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="#0A0F14" opacity="0.24"/>
+      </g>
+      <g transform="rotate(90)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="#0A0F14" opacity="0.24"/>
+      </g>
+      <g transform="rotate(150)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="#0A0F14" opacity="0.24"/>
+      </g>
+      <g transform="rotate(210)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="#0A0F14" opacity="0.24"/>
+      </g>
+      <g transform="rotate(270)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="#0A0F14" opacity="0.24"/>
+      </g>
+      <g transform="rotate(330)">
+        <path d="M0 -250C70 -170 78 -74 0 0C-78 -74 -70 -170 0 -250Z" fill="#0A0F14" opacity="0.24"/>
+      </g>
+    </g>
+
+    <circle r="52" fill="#EADCC8" opacity="0.92"/>
+    <circle r="24" fill="#C6601F"/>
+    <circle r="9" fill="#0A0F14"/>
+  </g>
+
+  <g stroke="#EADCC8" stroke-opacity="0.35" stroke-width="1.3" fill="none" stroke-linecap="round">
+    <path d="M120 770C190 690 290 676 370 714"/>
+    <path d="M680 770C610 690 510 676 430 714"/>
+    <path d="M400 826V914"/>
+  </g>
+  <g fill="#EADCC8">
+    <circle cx="120" cy="770" r="3.4" opacity="0.6"/>
+    <circle cx="680" cy="770" r="3.4" opacity="0.6"/>
+    <circle cx="360" cy="712" r="2.2" opacity="0.4"/>
+    <circle cx="440" cy="712" r="2.2" opacity="0.4"/>
+  </g>
+  <circle cx="400" cy="930" r="5" fill="#C6601F"/>
+
+  <g stroke="#7FB3B8" stroke-opacity="0.22" stroke-width="1">
+    <path d="M60 120H180M620 884H740"/>
+  </g>
+</svg>
